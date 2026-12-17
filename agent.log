@@ -1,0 +1,1000 @@
+[11:58:17] [INFO] Key: F87E...2CE4
+[11:58:17] [INFO] Validating session...
+[11:58:18] [ERR] Session: rejected - No active licenses
+[11:58:18] [ERR] Saved key rejected, please enter a new one
+[11:58:18] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23054 gone)) Thu Dec 17 11:58:25 CST 2026
+[WATCHDOG] New agent pid: 23158 (root, detached) Thu Dec 17 11:58:25 CST 2026
+[11:58:26] [INFO] Startup kill-sweep [agent.lua]: killing pid=23174 (was running for 1978930s)
+[11:58:27] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=23187 (was running for 1978930s)
+[11:58:27] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:58:27] [INFO] Key: F87E...2CE4
+[11:58:27] [INFO] Validating session...
+[11:58:28] [ERR] Session: rejected - No active licenses
+[11:58:28] [ERR] Saved key rejected, please enter a new one
+[11:58:28] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23158 gone)) Thu Dec 17 11:58:35 CST 2026
+[WATCHDOG] New agent pid: 23264 (root, detached) Thu Dec 17 11:58:35 CST 2026
+[11:58:37] [INFO] Startup kill-sweep [agent.lua]: killing pid=23280 (was running for 1978940s)
+[11:58:37] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=23293 (was running for 1978940s)
+[11:58:37] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:58:37] [INFO] Key: F87E...2CE4
+[11:58:37] [INFO] Validating session...
+[11:58:38] [ERR] Session: rejected - No active licenses
+[11:58:38] [ERR] Saved key rejected, please enter a new one
+[11:58:38] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23264 gone)) Thu Dec 17 11:58:45 CST 2026
+[WATCHDOG] New agent pid: 23367 (root, detached) Thu Dec 17 11:58:45 CST 2026
+[11:58:47] [INFO] Startup kill-sweep [agent.lua]: killing pid=23383 (was running for 1978950s)
+[11:58:47] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=23396 (was running for 1978950s)
+[11:58:48] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:58:48] [INFO] Key: F87E...2CE4
+[11:58:48] [INFO] Validating session...
+[11:58:48] [ERR] Session: rejected - No active licenses
+[11:58:48] [ERR] Saved key rejected, please enter a new one
+[11:58:48] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23367 gone)) Thu Dec 17 11:58:55 CST 2026
+[WATCHDOG] New agent pid: 23498 (root, detached) Thu Dec 17 11:58:55 CST 2026
+[11:58:57] [INFO] Startup kill-sweep [agent.lua]: killing pid=23514 (was running for 1978960s)
+[11:58:57] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=23527 (was running for 1978960s)
+[11:58:58] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:58:58] [INFO] Key: F87E...2CE4
+[11:58:58] [INFO] Validating session...
+[11:58:58] [ERR] Session: rejected - No active licenses
+[11:58:58] [ERR] Saved key rejected, please enter a new one
+[11:58:58] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23498 gone)) Thu Dec 17 11:59:05 CST 2026
+[WATCHDOG] New agent pid: 23603 (root, detached) Thu Dec 17 11:59:06 CST 2026
+[11:59:07] [INFO] Startup kill-sweep [agent.lua]: killing pid=23618 (was running for 1978970s)
+[11:59:07] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=23631 (was running for 1978971s)
+[11:59:08] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:59:08] [INFO] Key: F87E...2CE4
+[11:59:08] [INFO] Validating session...
+[11:59:09] [ERR] Session: rejected - No active licenses
+[11:59:09] [ERR] Saved key rejected, please enter a new one
+[11:59:09] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23603 gone)) Thu Dec 17 11:59:16 CST 2026
+[WATCHDOG] New agent pid: 23707 (root, detached) Thu Dec 17 11:59:16 CST 2026
+[11:59:17] [INFO] Startup kill-sweep [agent.lua]: killing pid=23722 (was running for 1978980s)
+[11:59:17] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=23735 (was running for 1978981s)
+[11:59:18] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:59:18] [INFO] Key: F87E...2CE4
+[11:59:18] [INFO] Validating session...
+[11:59:18] [ERR] Session: rejected - No active licenses
+[11:59:18] [ERR] Saved key rejected, please enter a new one
+[11:59:18] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23707 gone)) Thu Dec 17 11:59:26 CST 2026
+[WATCHDOG] New agent pid: 23812 (root, detached) Thu Dec 17 11:59:26 CST 2026
+[11:59:27] [INFO] Startup kill-sweep [agent.lua]: killing pid=23828 (was running for 1978991s)
+[11:59:27] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=23841 (was running for 1978991s)
+[11:59:28] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:59:28] [INFO] Key: F87E...2CE4
+[11:59:28] [INFO] Validating session...
+[11:59:29] [ERR] Session: rejected - No active licenses
+[11:59:29] [ERR] Saved key rejected, please enter a new one
+[11:59:29] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23812 gone)) Thu Dec 17 11:59:36 CST 2026
+[WATCHDOG] New agent pid: 23916 (root, detached) Thu Dec 17 11:59:36 CST 2026
+[11:59:37] [INFO] Startup kill-sweep [agent.lua]: killing pid=23932 (was running for 1979001s)
+[11:59:38] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=23945 (was running for 1979001s)
+[11:59:38] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:59:38] [INFO] Key: F87E...2CE4
+[11:59:38] [INFO] Validating session...
+[11:59:39] [ERR] Session: rejected - No active licenses
+[11:59:39] [ERR] Saved key rejected, please enter a new one
+[11:59:39] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 23916 gone)) Thu Dec 17 11:59:46 CST 2026
+[WATCHDOG] New agent pid: 24030 (root, detached) Thu Dec 17 11:59:46 CST 2026
+[11:59:47] [INFO] Startup kill-sweep [agent.lua]: killing pid=24046 (was running for 1979011s)
+[11:59:47] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24060 (was running for 1979011s)
+[11:59:48] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:59:48] [INFO] Key: F87E...2CE4
+[11:59:48] [INFO] Validating session...
+[11:59:49] [ERR] Session: rejected - No active licenses
+[11:59:49] [ERR] Saved key rejected, please enter a new one
+[11:59:49] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24030 gone)) Thu Dec 17 11:59:56 CST 2026
+[WATCHDOG] New agent pid: 24163 (root, detached) Thu Dec 17 11:59:56 CST 2026
+[11:59:58] [INFO] Startup kill-sweep [agent.lua]: killing pid=24178 (was running for 1979021s)
+[11:59:58] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24191 (was running for 1979021s)
+[11:59:58] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[11:59:59] [INFO] Key: F87E...2CE4
+[11:59:59] [INFO] Validating session...
+[11:59:59] [ERR] Session: rejected - No active licenses
+[11:59:59] [ERR] Saved key rejected, please enter a new one
+[11:59:59] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24163 gone)) Thu Dec 17 12:00:06 CST 2026
+[WATCHDOG] New agent pid: 24268 (root, detached) Thu Dec 17 12:00:06 CST 2026
+[12:00:08] [INFO] Startup kill-sweep [agent.lua]: killing pid=24284 (was running for 1979031s)
+[12:00:08] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24297 (was running for 1979031s)
+[12:00:09] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:00:09] [INFO] Key: F87E...2CE4
+[12:00:09] [INFO] Validating session...
+[12:00:09] [ERR] Session: rejected - No active licenses
+[12:00:09] [ERR] Saved key rejected, please enter a new one
+[12:00:09] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24268 gone)) Thu Dec 17 12:00:16 CST 2026
+[WATCHDOG] New agent pid: 24372 (root, detached) Thu Dec 17 12:00:16 CST 2026
+[12:00:18] [INFO] Startup kill-sweep [agent.lua]: killing pid=24387 (was running for 1979041s)
+[12:00:18] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24400 (was running for 1979041s)
+[12:00:19] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:00:19] [INFO] Key: F87E...2CE4
+[12:00:19] [INFO] Validating session...
+[12:00:20] [ERR] Session: rejected - No active licenses
+[12:00:20] [ERR] Saved key rejected, please enter a new one
+[12:00:20] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24372 gone)) Thu Dec 17 12:00:26 CST 2026
+[WATCHDOG] New agent pid: 24476 (root, detached) Thu Dec 17 12:00:27 CST 2026
+[12:00:28] [INFO] Startup kill-sweep [agent.lua]: killing pid=24492 (was running for 1979051s)
+[12:00:28] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24505 (was running for 1979052s)
+[12:00:29] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:00:29] [INFO] Key: F87E...2CE4
+[12:00:29] [INFO] Validating session...
+[12:00:30] [ERR] Session: rejected - No active licenses
+[12:00:30] [ERR] Saved key rejected, please enter a new one
+[12:00:30] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24476 gone)) Thu Dec 17 12:00:37 CST 2026
+[WATCHDOG] New agent pid: 24581 (root, detached) Thu Dec 17 12:00:37 CST 2026
+[12:00:38] [INFO] Startup kill-sweep [agent.lua]: killing pid=24596 (was running for 1979062s)
+[12:00:38] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24609 (was running for 1979062s)
+[12:00:39] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:00:39] [INFO] Key: F87E...2CE4
+[12:00:39] [INFO] Validating session...
+[12:00:40] [ERR] Session: rejected - No active licenses
+[12:00:40] [ERR] Saved key rejected, please enter a new one
+[12:00:40] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24581 gone)) Thu Dec 17 12:00:47 CST 2026
+[WATCHDOG] New agent pid: 24684 (root, detached) Thu Dec 17 12:00:47 CST 2026
+[12:00:48] [INFO] Startup kill-sweep [agent.lua]: killing pid=24726 (was running for 1979072s)
+[12:00:48] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24739 (was running for 1979072s)
+[12:00:49] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:00:49] [INFO] Key: F87E...2CE4
+[12:00:49] [INFO] Validating session...
+[12:00:50] [ERR] Session: rejected - No active licenses
+[12:00:50] [ERR] Saved key rejected, please enter a new one
+[12:00:50] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24684 gone)) Thu Dec 17 12:00:57 CST 2026
+[WATCHDOG] New agent pid: 24816 (root, detached) Thu Dec 17 12:00:57 CST 2026
+[12:00:58] [INFO] Startup kill-sweep [agent.lua]: killing pid=24832 (was running for 1979082s)
+[12:00:58] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24845 (was running for 1979082s)
+[12:00:59] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:00:59] [INFO] Key: F87E...2CE4
+[12:00:59] [INFO] Validating session...
+[12:01:00] [ERR] Session: rejected - No active licenses
+[12:01:00] [ERR] Saved key rejected, please enter a new one
+[12:01:00] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24816 gone)) Thu Dec 17 12:01:07 CST 2026
+[WATCHDOG] New agent pid: 24924 (root, detached) Thu Dec 17 12:01:07 CST 2026
+[12:01:08] [INFO] Startup kill-sweep [agent.lua]: killing pid=24939 (was running for 1979092s)
+[12:01:09] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=24952 (was running for 1979092s)
+[12:01:09] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:01:09] [INFO] Key: F87E...2CE4
+[12:01:09] [INFO] Validating session...
+[12:01:10] [ERR] Session: rejected - No active licenses
+[12:01:10] [ERR] Saved key rejected, please enter a new one
+[12:01:10] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 24924 gone)) Thu Dec 17 12:01:17 CST 2026
+[WATCHDOG] New agent pid: 25027 (root, detached) Thu Dec 17 12:01:17 CST 2026
+[12:01:19] [INFO] Startup kill-sweep [agent.lua]: killing pid=25042 (was running for 1979102s)
+[12:01:19] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25055 (was running for 1979102s)
+[12:01:20] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:01:20] [INFO] Key: F87E...2CE4
+[12:01:20] [INFO] Validating session...
+[12:01:20] [ERR] Session: rejected - No active licenses
+[12:01:20] [ERR] Saved key rejected, please enter a new one
+[12:01:20] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25027 gone)) Thu Dec 17 12:01:27 CST 2026
+[WATCHDOG] New agent pid: 25132 (root, detached) Thu Dec 17 12:01:27 CST 2026
+[12:01:29] [INFO] Startup kill-sweep [agent.lua]: killing pid=25147 (was running for 1979112s)
+[12:01:29] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25160 (was running for 1979112s)
+[12:01:29] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:01:29] [INFO] Key: F87E...2CE4
+[12:01:29] [INFO] Validating session...
+[12:01:30] [ERR] Session: rejected - No active licenses
+[12:01:30] [ERR] Saved key rejected, please enter a new one
+[12:01:30] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25132 gone)) Thu Dec 17 12:01:37 CST 2026
+[WATCHDOG] New agent pid: 25235 (root, detached) Thu Dec 17 12:01:37 CST 2026
+[12:01:39] [INFO] Startup kill-sweep [agent.lua]: killing pid=25251 (was running for 1979122s)
+[12:01:39] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25264 (was running for 1979122s)
+[12:01:40] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:01:40] [INFO] Key: F87E...2CE4
+[12:01:40] [INFO] Validating session...
+[12:01:40] [ERR] Session: rejected - No active licenses
+[12:01:40] [ERR] Saved key rejected, please enter a new one
+[12:01:40] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25235 gone)) Thu Dec 17 12:01:47 CST 2026
+[WATCHDOG] New agent pid: 25338 (root, detached) Thu Dec 17 12:01:48 CST 2026
+[12:01:49] [INFO] Startup kill-sweep [agent.lua]: killing pid=25381 (was running for 1979132s)
+[12:01:49] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25394 (was running for 1979133s)
+[12:01:50] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:01:50] [INFO] Key: F87E...2CE4
+[12:01:50] [INFO] Validating session...
+[12:01:51] [ERR] Session: rejected - No active licenses
+[12:01:51] [ERR] Saved key rejected, please enter a new one
+[12:01:51] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25338 gone)) Thu Dec 17 12:01:58 CST 2026
+[WATCHDOG] New agent pid: 25469 (root, detached) Thu Dec 17 12:01:58 CST 2026
+[12:01:59] [INFO] Startup kill-sweep [agent.lua]: killing pid=25484 (was running for 1979142s)
+[12:01:59] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25497 (was running for 1979143s)
+[12:02:00] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:02:00] [INFO] Key: F87E...2CE4
+[12:02:00] [INFO] Validating session...
+[12:02:01] [ERR] Session: rejected - No active licenses
+[12:02:01] [ERR] Saved key rejected, please enter a new one
+[12:02:01] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25469 gone)) Thu Dec 17 12:02:08 CST 2026
+[WATCHDOG] New agent pid: 25575 (root, detached) Thu Dec 17 12:02:08 CST 2026
+[12:02:09] [INFO] Startup kill-sweep [agent.lua]: killing pid=25590 (was running for 1979153s)
+[12:02:09] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25603 (was running for 1979153s)
+[12:02:10] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:02:10] [INFO] Key: F87E...2CE4
+[12:02:10] [INFO] Validating session...
+[12:02:11] [ERR] Session: rejected - No active licenses
+[12:02:11] [ERR] Saved key rejected, please enter a new one
+[12:02:11] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25575 gone)) Thu Dec 17 12:02:18 CST 2026
+[WATCHDOG] New agent pid: 25684 (root, detached) Thu Dec 17 12:02:18 CST 2026
+[12:02:19] [INFO] Startup kill-sweep [agent.lua]: killing pid=25699 (was running for 1979163s)
+[12:02:19] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25712 (was running for 1979163s)
+[12:02:20] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:02:20] [INFO] Key: F87E...2CE4
+[12:02:20] [INFO] Validating session...
+[12:02:21] [ERR] Session: rejected - No active licenses
+[12:02:21] [ERR] Saved key rejected, please enter a new one
+[12:02:21] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25684 gone)) Thu Dec 17 12:02:28 CST 2026
+[WATCHDOG] New agent pid: 25826 (root, detached) Thu Dec 17 12:02:28 CST 2026
+[12:02:29] [INFO] Startup kill-sweep [agent.lua]: killing pid=25843 (was running for 1979173s)
+[12:02:29] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25856 (was running for 1979173s)
+[12:02:30] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:02:30] [INFO] Key: F87E...2CE4
+[12:02:30] [INFO] Validating session...
+[12:02:31] [ERR] Session: rejected - No active licenses
+[12:02:31] [ERR] Saved key rejected, please enter a new one
+[12:02:31] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25826 gone)) Thu Dec 17 12:02:38 CST 2026
+[WATCHDOG] New agent pid: 25932 (root, detached) Thu Dec 17 12:02:38 CST 2026
+[12:02:40] [INFO] Startup kill-sweep [agent.lua]: killing pid=25947 (was running for 1979183s)
+[12:02:40] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=25960 (was running for 1979183s)
+[12:02:40] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:02:40] [INFO] Key: F87E...2CE4
+[12:02:40] [INFO] Validating session...
+[12:02:41] [ERR] Session: rejected - No active licenses
+[12:02:41] [ERR] Saved key rejected, please enter a new one
+[12:02:41] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 25932 gone)) Thu Dec 17 12:02:48 CST 2026
+[WATCHDOG] New agent pid: 26062 (root, detached) Thu Dec 17 12:02:48 CST 2026
+[12:02:50] [INFO] Startup kill-sweep [agent.lua]: killing pid=26077 (was running for 1979193s)
+[12:02:50] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26090 (was running for 1979193s)
+[12:02:50] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:02:50] [INFO] Key: F87E...2CE4
+[12:02:50] [INFO] Validating session...
+[12:02:51] [ERR] Session: rejected - No active licenses
+[12:02:51] [ERR] Saved key rejected, please enter a new one
+[12:02:51] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26062 gone)) Thu Dec 17 12:02:58 CST 2026
+[WATCHDOG] New agent pid: 26167 (root, detached) Thu Dec 17 12:02:58 CST 2026
+[12:03:00] [INFO] Startup kill-sweep [agent.lua]: killing pid=26183 (was running for 1979203s)
+[12:03:00] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26196 (was running for 1979203s)
+[12:03:01] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:03:01] [INFO] Key: F87E...2CE4
+[12:03:01] [INFO] Validating session...
+[12:03:02] [ERR] Session: rejected - No active licenses
+[12:03:02] [ERR] Saved key rejected, please enter a new one
+[12:03:02] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26167 gone)) Thu Dec 17 12:03:08 CST 2026
+[WATCHDOG] New agent pid: 26272 (root, detached) Thu Dec 17 12:03:08 CST 2026
+[12:03:10] [INFO] Startup kill-sweep [agent.lua]: killing pid=26287 (was running for 1979213s)
+[12:03:10] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26300 (was running for 1979213s)
+[12:03:11] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:03:11] [INFO] Key: F87E...2CE4
+[12:03:11] [INFO] Validating session...
+[12:03:11] [ERR] Session: rejected - No active licenses
+[12:03:11] [ERR] Saved key rejected, please enter a new one
+[12:03:11] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26272 gone)) Thu Dec 17 12:03:19 CST 2026
+[WATCHDOG] New agent pid: 26375 (root, detached) Thu Dec 17 12:03:19 CST 2026
+[12:03:20] [INFO] Startup kill-sweep [agent.lua]: killing pid=26390 (was running for 1979223s)
+[12:03:20] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26403 (was running for 1979224s)
+[12:03:21] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:03:21] [INFO] Key: F87E...2CE4
+[12:03:21] [INFO] Validating session...
+[12:03:22] [ERR] Session: rejected - No active licenses
+[12:03:22] [ERR] Saved key rejected, please enter a new one
+[12:03:22] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26375 gone)) Thu Dec 17 12:03:29 CST 2026
+[WATCHDOG] New agent pid: 26481 (root, detached) Thu Dec 17 12:03:29 CST 2026
+[12:03:30] [INFO] Startup kill-sweep [agent.lua]: killing pid=26497 (was running for 1979234s)
+[12:03:30] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26510 (was running for 1979234s)
+[12:03:31] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:03:31] [INFO] Key: F87E...2CE4
+[12:03:31] [INFO] Validating session...
+[12:03:32] [ERR] Session: rejected - No active licenses
+[12:03:32] [ERR] Saved key rejected, please enter a new one
+[12:03:32] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26481 gone)) Thu Dec 17 12:03:39 CST 2026
+[WATCHDOG] New agent pid: 26585 (root, detached) Thu Dec 17 12:03:39 CST 2026
+[12:03:40] [INFO] Startup kill-sweep [agent.lua]: killing pid=26600 (was running for 1979244s)
+[12:03:40] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26613 (was running for 1979244s)
+[12:03:41] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:03:41] [INFO] Key: F87E...2CE4
+[12:03:41] [INFO] Validating session...
+[12:03:42] [ERR] Session: rejected - No active licenses
+[12:03:42] [ERR] Saved key rejected, please enter a new one
+[12:03:42] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26585 gone)) Thu Dec 17 12:03:49 CST 2026
+[WATCHDOG] New agent pid: 26716 (root, detached) Thu Dec 17 12:03:49 CST 2026
+[12:03:50] [INFO] Startup kill-sweep [agent.lua]: killing pid=26732 (was running for 1979254s)
+[12:03:50] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26745 (was running for 1979254s)
+[12:03:51] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:03:51] [INFO] Key: F87E...2CE4
+[12:03:51] [INFO] Validating session...
+[12:03:52] [ERR] Session: rejected - No active licenses
+[12:03:52] [ERR] Saved key rejected, please enter a new one
+[12:03:52] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26716 gone)) Thu Dec 17 12:03:59 CST 2026
+[WATCHDOG] New agent pid: 26820 (root, detached) Thu Dec 17 12:03:59 CST 2026
+[12:04:00] [INFO] Startup kill-sweep [agent.lua]: killing pid=26838 (was running for 1979264s)
+[12:04:01] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26851 (was running for 1979264s)
+[12:04:01] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:04:01] [INFO] Key: F87E...2CE4
+[12:04:01] [INFO] Validating session...
+[12:04:02] [ERR] Session: rejected - No active licenses
+[12:04:02] [ERR] Saved key rejected, please enter a new one
+[12:04:02] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26820 gone)) Thu Dec 17 12:04:09 CST 2026
+[WATCHDOG] New agent pid: 26927 (root, detached) Thu Dec 17 12:04:09 CST 2026
+[12:04:11] [INFO] Startup kill-sweep [agent.lua]: killing pid=26942 (was running for 1979274s)
+[12:04:11] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=26955 (was running for 1979274s)
+[12:04:12] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:04:12] [INFO] Key: F87E...2CE4
+[12:04:12] [INFO] Validating session...
+[12:04:12] [ERR] Session: rejected - No active licenses
+[12:04:12] [ERR] Saved key rejected, please enter a new one
+[12:04:12] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 26927 gone)) Thu Dec 17 12:04:19 CST 2026
+[WATCHDOG] New agent pid: 27030 (root, detached) Thu Dec 17 12:04:19 CST 2026
+[12:04:21] [INFO] Startup kill-sweep [agent.lua]: killing pid=27045 (was running for 1979284s)
+[12:04:21] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27058 (was running for 1979284s)
+[12:04:22] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:04:22] [INFO] Key: F87E...2CE4
+[12:04:22] [INFO] Validating session...
+[12:04:22] [ERR] Session: rejected - No active licenses
+[12:04:22] [ERR] Saved key rejected, please enter a new one
+[12:04:22] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27030 gone)) Thu Dec 17 12:04:29 CST 2026
+[WATCHDOG] New agent pid: 27155 (root, detached) Thu Dec 17 12:04:29 CST 2026
+[12:04:31] [INFO] Startup kill-sweep [agent.lua]: killing pid=27170 (was running for 1979294s)
+[12:04:31] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27184 (was running for 1979294s)
+[12:04:32] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:04:32] [INFO] Key: F87E...2CE4
+[12:04:32] [INFO] Validating session...
+[12:04:32] [ERR] Session: rejected - No active licenses
+[12:04:32] [ERR] Saved key rejected, please enter a new one
+[12:04:32] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27155 gone)) Thu Dec 17 12:04:40 CST 2026
+[WATCHDOG] New agent pid: 27258 (root, detached) Thu Dec 17 12:04:40 CST 2026
+[12:04:41] [INFO] Startup kill-sweep [agent.lua]: killing pid=27274 (was running for 1979304s)
+[12:04:41] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27287 (was running for 1979305s)
+[12:04:42] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:04:42] [INFO] Key: F87E...2CE4
+[12:04:42] [INFO] Validating session...
+[12:04:43] [ERR] Session: rejected - No active licenses
+[12:04:43] [ERR] Saved key rejected, please enter a new one
+[12:04:43] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27258 gone)) Thu Dec 17 12:04:50 CST 2026
+[WATCHDOG] New agent pid: 27394 (root, detached) Thu Dec 17 12:04:50 CST 2026
+[12:04:51] [INFO] Startup kill-sweep [agent.lua]: killing pid=27411 (was running for 1979315s)
+[12:04:51] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27424 (was running for 1979315s)
+[12:04:52] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:04:52] [INFO] Key: F87E...2CE4
+[12:04:52] [INFO] Validating session...
+[12:04:53] [ERR] Session: rejected - No active licenses
+[12:04:53] [ERR] Saved key rejected, please enter a new one
+[12:04:53] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27394 gone)) Thu Dec 17 12:05:00 CST 2026
+[WATCHDOG] New agent pid: 27506 (root, detached) Thu Dec 17 12:05:00 CST 2026
+[12:05:01] [INFO] Startup kill-sweep [agent.lua]: killing pid=27522 (was running for 1979325s)
+[12:05:01] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27535 (was running for 1979325s)
+[12:05:02] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:05:02] [INFO] Key: F87E...2CE4
+[12:05:02] [INFO] Validating session...
+[12:05:05] [ERR] Session: rejected - No active licenses
+[12:05:05] [ERR] Saved key rejected, please enter a new one
+[12:05:05] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27506 gone)) Thu Dec 17 12:05:10 CST 2026
+[WATCHDOG] New agent pid: 27610 (root, detached) Thu Dec 17 12:05:10 CST 2026
+[12:05:11] [INFO] Startup kill-sweep [agent.lua]: killing pid=27626 (was running for 1979335s)
+[12:05:11] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27639 (was running for 1979335s)
+[12:05:12] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:05:12] [INFO] Key: F87E...2CE4
+[12:05:12] [INFO] Validating session...
+[12:05:13] [ERR] Session: rejected - No active licenses
+[12:05:13] [ERR] Saved key rejected, please enter a new one
+[12:05:13] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27610 gone)) Thu Dec 17 12:05:20 CST 2026
+[WATCHDOG] New agent pid: 27713 (root, detached) Thu Dec 17 12:05:20 CST 2026
+[12:05:21] [INFO] Startup kill-sweep [agent.lua]: killing pid=27729 (was running for 1979345s)
+[12:05:22] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27742 (was running for 1979345s)
+[12:05:22] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:05:22] [INFO] Key: F87E...2CE4
+[12:05:22] [INFO] Validating session...
+[12:05:23] [ERR] Session: rejected - No active licenses
+[12:05:23] [ERR] Saved key rejected, please enter a new one
+[12:05:23] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27713 gone)) Thu Dec 17 12:05:30 CST 2026
+[WATCHDOG] New agent pid: 27819 (root, detached) Thu Dec 17 12:05:30 CST 2026
+[12:05:32] [INFO] Startup kill-sweep [agent.lua]: killing pid=27835 (was running for 1979355s)
+[12:05:32] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27848 (was running for 1979355s)
+[12:05:33] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:05:33] [INFO] Key: F87E...2CE4
+[12:05:33] [INFO] Validating session...
+[12:05:33] [ERR] Session: rejected - No active licenses
+[12:05:33] [ERR] Saved key rejected, please enter a new one
+[12:05:33] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27819 gone)) Thu Dec 17 12:05:40 CST 2026
+[WATCHDOG] New agent pid: 27922 (root, detached) Thu Dec 17 12:05:40 CST 2026
+[12:05:42] [INFO] Startup kill-sweep [agent.lua]: killing pid=27938 (was running for 1979365s)
+[12:05:42] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=27951 (was running for 1979365s)
+[12:05:43] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:05:43] [INFO] Key: F87E...2CE4
+[12:05:43] [INFO] Validating session...
+[12:05:43] [ERR] Session: rejected - No active licenses
+[12:05:43] [ERR] Saved key rejected, please enter a new one
+[12:05:43] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 27922 gone)) Thu Dec 17 12:05:50 CST 2026
+[WATCHDOG] New agent pid: 28052 (root, detached) Thu Dec 17 12:05:50 CST 2026
+[12:05:52] [INFO] Startup kill-sweep [agent.lua]: killing pid=28069 (was running for 1979375s)
+[12:05:52] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28082 (was running for 1979375s)
+[12:05:53] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:05:53] [INFO] Key: F87E...2CE4
+[12:05:53] [INFO] Validating session...
+[12:05:54] [ERR] Session: rejected - No active licenses
+[12:05:54] [ERR] Saved key rejected, please enter a new one
+[12:05:54] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28052 gone)) Thu Dec 17 12:06:01 CST 2026
+[WATCHDOG] New agent pid: 28159 (root, detached) Thu Dec 17 12:06:01 CST 2026
+[12:06:02] [INFO] Startup kill-sweep [agent.lua]: killing pid=28176 (was running for 1979385s)
+[12:06:02] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28189 (was running for 1979386s)
+[12:06:03] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:06:03] [INFO] Key: F87E...2CE4
+[12:06:03] [INFO] Validating session...
+[12:06:04] [ERR] Session: rejected - No active licenses
+[12:06:04] [ERR] Saved key rejected, please enter a new one
+[12:06:04] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28159 gone)) Thu Dec 17 12:06:11 CST 2026
+[WATCHDOG] New agent pid: 28263 (root, detached) Thu Dec 17 12:06:11 CST 2026
+[12:06:12] [INFO] Startup kill-sweep [agent.lua]: killing pid=28279 (was running for 1979396s)
+[12:06:12] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28292 (was running for 1979396s)
+[12:06:13] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:06:13] [INFO] Key: F87E...2CE4
+[12:06:13] [INFO] Validating session...
+[12:06:14] [ERR] Session: rejected - No active licenses
+[12:06:14] [ERR] Saved key rejected, please enter a new one
+[12:06:14] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28263 gone)) Thu Dec 17 12:06:21 CST 2026
+[WATCHDOG] New agent pid: 28366 (root, detached) Thu Dec 17 12:06:21 CST 2026
+[12:06:22] [INFO] Startup kill-sweep [agent.lua]: killing pid=28382 (was running for 1979406s)
+[12:06:22] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28395 (was running for 1979406s)
+[12:06:23] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:06:23] [INFO] Key: F87E...2CE4
+[12:06:23] [INFO] Validating session...
+[12:06:25] [ERR] Session: rejected - No active licenses
+[12:06:25] [ERR] Saved key rejected, please enter a new one
+[12:06:25] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28366 gone)) Thu Dec 17 12:06:31 CST 2026
+[WATCHDOG] New agent pid: 28472 (root, detached) Thu Dec 17 12:06:31 CST 2026
+[12:06:32] [INFO] Startup kill-sweep [agent.lua]: killing pid=28488 (was running for 1979416s)
+[12:06:32] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28501 (was running for 1979416s)
+[12:06:33] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:06:33] [INFO] Key: F87E...2CE4
+[12:06:33] [INFO] Validating session...
+[12:06:34] [ERR] Session: rejected - No active licenses
+[12:06:34] [ERR] Saved key rejected, please enter a new one
+[12:06:34] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28472 gone)) Thu Dec 17 12:06:41 CST 2026
+[WATCHDOG] New agent pid: 28576 (root, detached) Thu Dec 17 12:06:41 CST 2026
+[12:06:43] [INFO] Startup kill-sweep [agent.lua]: killing pid=28591 (was running for 1979426s)
+[12:06:43] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28604 (was running for 1979426s)
+[12:06:43] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:06:43] [INFO] Key: F87E...2CE4
+[12:06:43] [INFO] Validating session...
+[12:06:44] [ERR] Session: rejected - No active licenses
+[12:06:44] [ERR] Saved key rejected, please enter a new one
+[12:06:44] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28576 gone)) Thu Dec 17 12:06:51 CST 2026
+[WATCHDOG] New agent pid: 28708 (root, detached) Thu Dec 17 12:06:51 CST 2026
+[12:06:53] [INFO] Startup kill-sweep [agent.lua]: killing pid=28725 (was running for 1979436s)
+[12:06:53] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28738 (was running for 1979436s)
+[12:06:54] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:06:54] [INFO] Key: F87E...2CE4
+[12:06:54] [INFO] Validating session...
+[12:06:55] [ERR] Session: rejected - No active licenses
+[12:06:55] [ERR] Saved key rejected, please enter a new one
+[12:06:55] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28708 gone)) Thu Dec 17 12:07:01 CST 2026
+[WATCHDOG] New agent pid: 28815 (root, detached) Thu Dec 17 12:07:01 CST 2026
+[12:07:03] [INFO] Startup kill-sweep [agent.lua]: killing pid=28830 (was running for 1979446s)
+[12:07:03] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28843 (was running for 1979446s)
+[12:07:04] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:07:04] [INFO] Key: F87E...2CE4
+[12:07:04] [INFO] Validating session...
+[12:07:05] [ERR] Session: rejected - No active licenses
+[12:07:05] [ERR] Saved key rejected, please enter a new one
+[12:07:05] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28815 gone)) Thu Dec 17 12:07:11 CST 2026
+[WATCHDOG] New agent pid: 28922 (root, detached) Thu Dec 17 12:07:12 CST 2026
+[12:07:13] [INFO] Startup kill-sweep [agent.lua]: killing pid=28943 (was running for 1979456s)
+[12:07:13] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=28956 (was running for 1979456s)
+[12:07:14] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:07:14] [INFO] Key: F87E...2CE4
+[12:07:14] [INFO] Validating session...
+[12:07:15] [ERR] Session: rejected - No active licenses
+[12:07:15] [ERR] Saved key rejected, please enter a new one
+[12:07:15] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 28922 gone)) Thu Dec 17 12:07:22 CST 2026
+[WATCHDOG] New agent pid: 29032 (root, detached) Thu Dec 17 12:07:22 CST 2026
+[12:07:23] [INFO] Startup kill-sweep [agent.lua]: killing pid=29047 (was running for 1979466s)
+[12:07:23] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=29060 (was running for 1979467s)
+[12:07:24] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:07:24] [INFO] Key: F87E...2CE4
+[12:07:24] [INFO] Validating session...
+[12:07:25] [ERR] Session: rejected - No active licenses
+[12:07:25] [ERR] Saved key rejected, please enter a new one
+[12:07:25] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 29032 gone)) Thu Dec 17 12:07:32 CST 2026
+[WATCHDOG] New agent pid: 29176 (root, detached) Thu Dec 17 12:07:32 CST 2026
+[12:07:33] [INFO] Startup kill-sweep [agent.lua]: killing pid=29191 (was running for 1979477s)
+[12:07:33] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=29204 (was running for 1979477s)
+[12:07:34] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:07:34] [INFO] Key: F87E...2CE4
+[12:07:34] [INFO] Validating session...
+[12:07:35] [ERR] Session: rejected - No active licenses
+[12:07:35] [ERR] Saved key rejected, please enter a new one
+[12:07:35] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 29176 gone)) Thu Dec 17 12:07:42 CST 2026
+[WATCHDOG] New agent pid: 29279 (root, detached) Thu Dec 17 12:07:42 CST 2026
+[12:07:43] [INFO] Startup kill-sweep [agent.lua]: killing pid=29294 (was running for 1979487s)
+[12:07:44] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=29307 (was running for 1979487s)
+[12:07:44] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:07:44] [INFO] Key: F87E...2CE4
+[12:07:44] [INFO] Validating session...
+[12:07:45] [ERR] Session: rejected - No active licenses
+[12:07:45] [ERR] Saved key rejected, please enter a new one
+[12:07:45] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 29279 gone)) Thu Dec 17 12:07:52 CST 2026
+[WATCHDOG] New agent pid: 29409 (root, detached) Thu Dec 17 12:07:52 CST 2026
+[12:07:53] [INFO] Startup kill-sweep [agent.lua]: killing pid=29424 (was running for 1979497s)
+[12:07:53] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=29437 (was running for 1979497s)
+[12:07:54] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:07:54] [INFO] Key: F87E...2CE4
+[12:07:54] [INFO] Validating session...
+[12:07:55] [ERR] Session: rejected - No active licenses
+[12:07:55] [ERR] Saved key rejected, please enter a new one
+[12:07:55] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 29409 gone)) Thu Dec 17 12:08:02 CST 2026
+[WATCHDOG] New agent pid: 29513 (root, detached) Thu Dec 17 12:08:02 CST 2026
+[12:08:04] [INFO] Startup kill-sweep [agent.lua]: killing pid=29529 (was running for 1979507s)
+[12:08:04] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=29542 (was running for 1979507s)
+[12:08:04] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:08:04] [INFO] Key: F87E...2CE4
+[12:08:04] [INFO] Validating session...
+[12:08:05] [ERR] Session: rejected - No active licenses
+[12:08:05] [ERR] Saved key rejected, please enter a new one
+[12:08:05] [ERR] Background mode: no valid script key, exiting
+[WATCHDOG] Restarting (reason: agent died (pid 29513 gone)) Thu Dec 17 12:08:12 CST 2026
+[WATCHDOG] New agent pid: 29617 (root, detached) Thu Dec 17 12:08:12 CST 2026
+[12:08:14] [INFO] Startup kill-sweep [agent.lua]: killing pid=29632 (was running for 1979517s)
+[12:08:14] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=29646 (was running for 1979517s)
+[12:08:15] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:08:15] [INFO] Key: F87E...2CE4
+[12:08:15] [INFO] Validating session...
+[12:08:15] [INFO] Session: authenticated
+[12:08:15] [INFO] Auto-boot enabled
+[12:08:15] [INFO] Entering main loop
+sh: can't create /sys/fs/cgroup/uid_0/cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup//cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup/pids//cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup/cpuset//cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup/cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup/freezer/cgroup.procs: No such file or directory
+[12:08:16] [INFO] Process hardened (pid 29617, oom -1000, nice -20, cgroup_escaped=true via cpuset)
+[12:08:16] [INFO] Watchdog + supervisor installed
+[SUPERVISOR] Started as root (pid 29776) Thu Dec 17 12:08:16 CST 2026
+[WATCHDOG] Started as root (pid 29781) Thu Dec 17 12:08:16 CST 2026
+[12:08:16] [INFO] Main-loop shell cap active: /data/data/com.termux/files/usr/bin/timeout -k 5 30s
+[12:08:21] [INFO] Device optimizations applied
+[12:08:21] [INFO] Connecting...
+[12:08:21] [INFO] Connecting to server...
+[12:08:21] [INFO] Connected, sending auth
+[12:08:21] [INFO] WS status: connected=true authed=false last_recv=0s last_send=-1s
+[12:08:22] [INFO] WS auth_ok
+[12:08:22] [INFO] Settings updated
+[12:08:23] [DBG] Session: active (1.0/15.0 slots)
+[12:08:45] [INFO] Started background rejoin (pid 30408)
+[12:08:45] [INFO] [addon] flow started (3 active)
+[12:10:21] [DBG] Session: active (5.0/15.0 slots)
+[12:12:21] [DBG] Session: active (5.0/15.0 slots)
+[12:13:17] [INFO] Device optimizations applied
+[12:13:21] [INFO] WS status: connected=true authed=true last_recv=30s last_send=29s
+[12:14:21] [DBG] Session: active (5.0/15.0 slots)
+[12:16:23] [DBG] Session: active (5.0/15.0 slots)
+[12:18:17] [INFO] Device optimizations applied
+[12:18:21] [INFO] WS status: connected=true authed=true last_recv=14s last_send=29s
+[12:18:24] [DBG] Session: active (5.0/15.0 slots)
+[12:20:21] [DBG] Session: active (5.0/15.0 slots)
+[12:22:21] [DBG] Session: active (5.0/15.0 slots)
+[12:23:17] [INFO] Device optimizations applied
+[12:23:21] [INFO] WS status: connected=true authed=true last_recv=44s last_send=29s
+[12:24:22] [DBG] Session: active (5.0/15.0 slots)
+[12:26:21] [DBG] Session: active (5.0/15.0 slots)
+[12:28:18] [INFO] Device optimizations applied
+[12:28:21] [INFO] WS status: connected=true authed=true last_recv=29s last_send=29s
+[12:28:21] [DBG] Session: active (5.0/15.0 slots)
+[12:30:14] [INFO] [addon] flow stopped (3 packages)
+[12:30:22] [DBG] Session: active (5.0/15.0 slots)
+[12:30:55] [INFO] Downloading: zetsU delta lite 03-2.750.2046.apk.apk
+[WATCHDOG] Main loop frozen (pid 29617, iteration 302s stale; main.alive fooled), killing... Thu Dec 17 12:35:48 CST 2026
+[WATCHDOG] Restarting (reason: loop frozen (iteration 302s stale)) Thu Dec 17 12:35:50 CST 2026
+[WATCHDOG] New agent pid: 2276 (root, detached) Thu Dec 17 12:35:50 CST 2026
+[12:35:52] [INFO] Startup kill-sweep [agent.lua]: killing pid=2293 (was running for 1981175s)
+[12:35:52] [INFO] Startup kill-sweep [agent.lua]: killing pid=30408 (was running for 0s)
+[12:35:52] [INFO] Startup kill-sweep [agent-obfuscated]: killing pid=2306 (was running for 1981175s)
+[12:35:53] [INFO] Device: samsung SM-A165F | Android 10 (SDK 29) | Storage 44GB
+[12:35:53] [INFO] Key: F87E...2CE4
+[12:35:53] [INFO] Validating session...
+[12:35:54] [INFO] Session: authenticated
+[12:35:54] [INFO] Auto-boot enabled
+[12:35:54] [INFO] Entering main loop
+sh: can't create /sys/fs/cgroup/uid_0/cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup//cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup/pids//cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup/cpuset//cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup/cgroup.procs: No such file or directory
+sh: can't create /sys/fs/cgroup/freezer/cgroup.procs: No such file or directory
+[12:35:55] [INFO] Process hardened (pid 2276, oom -1000, nice -20, cgroup_escaped=true via cpuset)
+[12:35:55] [INFO] Watchdog + supervisor installed
+[SUPERVISOR] Started as root (pid 2442) Thu Dec 17 12:35:55 CST 2026
+[12:35:55] [INFO] Main-loop shell cap active: /data/data/com.termux/files/usr/bin/timeout -k 5 30s
+[WATCHDOG] Started as root (pid 2447) Thu Dec 17 12:35:55 CST 2026
+[12:36:00] [INFO] Device optimizations applied
+[12:36:00] [INFO] Connecting...
+[12:36:00] [INFO] Connecting to server...
+[12:36:01] [INFO] Connected, sending auth
+[12:36:01] [INFO] WS status: connected=true authed=false last_recv=0s last_send=-1s
+[12:36:01] [INFO] WS auth_ok
+[12:36:01] [INFO] Settings updated
+[12:36:03] [DBG] Session: active (5.0/15.0 slots)
+[12:38:04] [DBG] Session: active (5.0/15.0 slots)
+[12:40:03] [DBG] Session: active (5.0/15.0 slots)
+[12:40:57] [INFO] Device optimizations applied
+[12:41:01] [INFO] WS status: connected=true authed=true last_recv=21s last_send=30s
+[12:42:03] [DBG] Session: active (5.0/15.0 slots)
+[12:44:03] [DBG] Session: active (5.0/15.0 slots)
+[12:45:56] [INFO] Device optimizations applied
+[12:46:01] [INFO] WS status: connected=true authed=true last_recv=4s last_send=30s
+[12:46:03] [DBG] Session: active (5.0/15.0 slots)
+[12:48:03] [DBG] Session: active (5.0/15.0 slots)
+[12:49:04] [INFO] Downloading: zetsU delta lite 02-2.750.2046.apk.apk
+[12:52:02] [INFO] Installing: zetsU delta lite 02-2.750.2046.apk.apk
+[12:52:06] [INFO] Installed: zetsU delta lite 02-2.750.2046.apk.apk
+[12:52:06] [INFO] install_apk batch complete
+[12:52:06] [INFO] WS status: connected=true authed=true last_recv=11s last_send=185s
+[12:52:10] [INFO] Device optimizations applied
+[12:52:10] [DBG] Session: active (5.0/15.0 slots)
+[12:54:08] [DBG] Session: active (5.0/15.0 slots)
+[12:56:08] [DBG] Session: active (5.0/15.0 slots)
+[12:57:06] [INFO] WS status: connected=true authed=true last_recv=41s last_send=30s
+[12:57:10] [INFO] Device optimizations applied
+[12:58:08] [DBG] Session: active (5.0/15.0 slots)
+[13:00:08] [DBG] Session: active (5.0/15.0 slots)
+[13:02:06] [INFO] WS status: connected=true authed=true last_recv=26s last_send=30s
+[13:02:10] [INFO] Device optimizations applied
+[13:02:10] [DBG] Session: active (5.0/15.0 slots)
+[13:04:08] [DBG] Session: active (5.0/15.0 slots)
+[13:06:07] [DBG] Session: token expiring, refreshing...
+[13:06:07] [INFO] Session: authenticated
+[13:06:08] [DBG] Session: active (5.0/15.0 slots)
+[13:07:06] [INFO] WS status: connected=true authed=true last_recv=10s last_send=30s
+[13:07:10] [INFO] Device optimizations applied
+[13:08:08] [DBG] Session: active (5.0/15.0 slots)
+[13:10:08] [DBG] Session: active (5.0/15.0 slots)
+[13:12:06] [INFO] WS status: connected=true authed=true last_recv=40s last_send=30s
+[13:12:10] [INFO] Device optimizations applied
+[13:12:10] [DBG] Session: active (5.0/15.0 slots)
+[13:13:19] [INFO] Downloading: zetsU delta lite 03-2.750.2046.apk.apk
+[13:13:50] [INFO] Cleaned 4 file(s) from 4 autoexec folder(s)
+[13:13:54] [INFO] Deploying 1 script(s) to 4 folder(s)
+[13:13:54] [INFO] Deployed: hopv2.lua
+[13:16:17] [INFO] Installing: zetsU delta lite 03-2.750.2046.apk.apk
+[13:16:21] [INFO] Installed: zetsU delta lite 03-2.750.2046.apk.apk
+[13:16:21] [INFO] install_apk batch complete
+[13:16:23] [DBG] Session: active (5.0/15.0 slots)
+[13:17:06] [INFO] WS status: connected=true authed=true last_recv=25s last_send=15s
+[13:17:08] [INFO] Device optimizations applied
+[13:18:23] [DBG] Session: active (5.0/15.0 slots)
+[13:20:23] [DBG] Session: active (5.0/15.0 slots)
+[13:22:06] [INFO] WS status: connected=true authed=true last_recv=10s last_send=15s
+[13:22:08] [INFO] Device optimizations applied
+[13:22:23] [DBG] Session: active (5.0/15.0 slots)
+[13:24:23] [DBG] Session: active (5.0/15.0 slots)
+[13:26:23] [DBG] Session: active (5.0/15.0 slots)
+[13:27:06] [INFO] WS status: connected=true authed=true last_recv=40s last_send=15s
+[13:27:08] [INFO] Device optimizations applied
+[13:28:23] [DBG] Session: active (5.0/15.0 slots)
+[13:30:23] [DBG] Session: active (5.0/15.0 slots)
+[13:32:06] [INFO] WS status: connected=true authed=true last_recv=25s last_send=15s
+[13:32:08] [INFO] Device optimizations applied
+[13:32:23] [DBG] Session: active (5.0/15.0 slots)
+[13:34:23] [DBG] Session: active (5.0/15.0 slots)
+[13:36:22] [DBG] Session: token expiring, refreshing...
+[13:36:23] [INFO] Session: authenticated
+[13:36:23] [DBG] Session: active (5.0/15.0 slots)
+[13:37:06] [INFO] WS status: connected=true authed=true last_recv=9s last_send=15s
+[13:37:08] [INFO] Device optimizations applied
+[13:38:23] [DBG] Session: active (5.0/15.0 slots)
+[13:40:23] [DBG] Session: active (5.0/15.0 slots)
+[13:42:06] [INFO] WS status: connected=true authed=true last_recv=39s last_send=15s
+[13:42:08] [INFO] Device optimizations applied
+[13:42:22] [DBG] Session: active (5.0/15.0 slots)
+[13:44:23] [DBG] Session: active (5.0/15.0 slots)
+[13:46:23] [DBG] Session: active (5.0/15.0 slots)
+[13:47:06] [INFO] WS status: connected=true authed=true last_recv=24s last_send=15s
+[13:47:08] [INFO] Device optimizations applied
+[13:48:23] [DBG] Session: active (5.0/15.0 slots)
+[13:50:23] [DBG] Session: active (5.0/15.0 slots)
+[13:52:06] [INFO] WS status: connected=true authed=true last_recv=9s last_send=15s
+[13:52:08] [INFO] Device optimizations applied
+[13:52:24] [DBG] Session: active (5.0/15.0 slots)
+[13:54:23] [DBG] Session: active (5.0/15.0 slots)
+[13:56:23] [DBG] Session: active (5.0/15.0 slots)
+[13:56:40] [INFO] Downloading: zetsU delta lite 01-2.750.2046.apk.apk
+[13:59:38] [INFO] Installing: zetsU delta lite 01-2.750.2046.apk.apk
+[13:59:42] [INFO] Installed: zetsU delta lite 01-2.750.2046.apk.apk
+[13:59:42] [INFO] install_apk batch complete
+[13:59:42] [INFO] WS status: connected=true authed=true last_recv=15s last_send=201s
+[13:59:46] [INFO] Device optimizations applied
+[13:59:47] [DBG] Session: active (5.0/15.0 slots)
+[14:01:44] [DBG] Session: active (5.0/15.0 slots)
+[14:03:44] [DBG] Session: active (5.0/15.0 slots)
+[14:04:42] [INFO] WS status: connected=true authed=true last_recv=44s last_send=30s
+[14:04:46] [INFO] Device optimizations applied
+[14:05:43] [DBG] Session: token expiring, refreshing...
+[14:05:44] [INFO] Session: authenticated
+[14:05:44] [DBG] Session: active (5.0/15.0 slots)
+[14:06:22] [INFO] [addon] flow stopped (3 packages)
+[14:07:11] [INFO] [addon] flow stopped (3 packages)
+[14:07:11] [INFO] [addon] config set: 3 package(s)
+[14:07:22] [INFO] [addon] config set: 3 package(s)
+[14:07:28] [INFO] Started background rejoin (pid 2684)
+[14:07:28] [INFO] [addon] flow started (3 active)
+[14:07:44] [DBG] Session: active (5.0/15.0 slots)
+[14:09:42] [INFO] WS status: connected=true authed=true last_recv=28s last_send=30s
+[14:09:46] [INFO] Device optimizations applied
+[14:09:47] [DBG] Session: active (5.0/15.0 slots)
+[14:10:22] [INFO] [addon] flow stopped (3 packages)
+[14:10:33] [INFO] ExtractCookie [com.roblox.clienu]: len=882 code=0 lines=0 warning_prefix=yes first30=[_|WARNING:-DO-NOT-SHARE-THIS.-] last20=[LQp9XEezbOlQI3hRPbv8]
+[14:10:33] [INFO] ExtractCookie [com.roblox.clienv]: len=880 code=0 lines=0 warning_prefix=yes first30=[_|WARNING:-DO-NOT-SHARE-THIS.-] last20=[Vhx1huI97RPV50sJPknU]
+[14:10:33] [INFO] ExtractCookie [com.roblox.clienw]: len=882 code=0 lines=0 warning_prefix=yes first30=[_|WARNING:-DO-NOT-SHARE-THIS.-] last20=[dmPgDZ3NN9WJITyYCpY4]
+[14:10:39] [INFO] Rejoin started (3 packages): adopted 1 already-running, stopped 2
+[14:10:39] [INFO] Background task already running
+[14:10:46] [INFO] Rejoin stopped
+[14:11:44] [DBG] Session: active (5.0/15.0 slots)
+[14:13:44] [DBG] Session: active (5.0/15.0 slots)
+[14:14:42] [INFO] WS status: connected=true authed=true last_recv=14s last_send=30s
+[14:14:46] [INFO] Device optimizations applied
+[14:15:44] [DBG] Session: active (5.0/15.0 slots)
+[14:17:44] [DBG] Session: active (5.0/15.0 slots)
+[14:19:42] [INFO] WS status: connected=true authed=true last_recv=44s last_send=30s
+[14:19:46] [INFO] Device optimizations applied
+[14:19:46] [DBG] Session: active (5.0/15.0 slots)
+[14:21:44] [DBG] Session: active (5.0/15.0 slots)
+[14:23:43] [DBG] Session: active (5.0/15.0 slots)
+[14:24:42] [INFO] WS status: connected=true authed=true last_recv=28s last_send=30s
+[14:24:46] [INFO] Device optimizations applied
+[14:25:43] [DBG] Session: active (5.0/15.0 slots)
+[14:27:43] [DBG] Session: active (5.0/15.0 slots)
+[14:29:42] [INFO] WS status: connected=true authed=true last_recv=13s last_send=30s
+[14:29:46] [INFO] Device optimizations applied
+[14:29:47] [DBG] Session: active (5.0/15.0 slots)
+[14:31:44] [DBG] Session: active (5.0/15.0 slots)
+[14:33:44] [DBG] Session: active (5.0/15.0 slots)
+[14:34:42] [INFO] WS status: connected=true authed=true last_recv=43s last_send=30s
+[14:34:46] [INFO] Device optimizations applied
+[14:35:43] [DBG] Session: token expiring, refreshing...
+[14:35:43] [INFO] Session: authenticated
+[14:35:44] [DBG] Session: active (5.0/15.0 slots)
+[14:37:43] [DBG] Session: active (5.0/15.0 slots)
+[14:39:42] [INFO] WS status: connected=true authed=true last_recv=27s last_send=30s
+[14:39:46] [INFO] Device optimizations applied
+[14:39:46] [DBG] Session: active (5.0/15.0 slots)
+[14:41:44] [DBG] Session: active (5.0/15.0 slots)
+[14:43:44] [DBG] Session: active (5.0/15.0 slots)
+[14:44:42] [INFO] WS status: connected=true authed=true last_recv=13s last_send=30s
+[14:44:45] [INFO] Device optimizations applied
+[14:45:43] [DBG] Session: active (5.0/15.0 slots)
+[14:47:43] [DBG] Session: active (5.0/15.0 slots)
+[14:49:42] [INFO] WS status: connected=true authed=true last_recv=43s last_send=30s
+[14:49:46] [INFO] Device optimizations applied
+[14:49:46] [DBG] Session: active (5.0/15.0 slots)
+[14:51:44] [DBG] Session: active (5.0/15.0 slots)
+[14:53:43] [DBG] Session: active (5.0/15.0 slots)
+[14:54:42] [INFO] WS status: connected=true authed=true last_recv=28s last_send=30s
+[14:54:45] [INFO] Device optimizations applied
+[14:55:43] [DBG] Session: active (5.0/15.0 slots)
+[14:57:43] [DBG] Session: active (5.0/15.0 slots)
+[14:59:42] [INFO] WS status: connected=true authed=true last_recv=13s last_send=30s
+[14:59:46] [INFO] Device optimizations applied
+[14:59:46] [DBG] Session: active (5.0/15.0 slots)
+[15:01:43] [DBG] Session: active (5.0/15.0 slots)
+[15:03:44] [DBG] Session: active (5.0/15.0 slots)
+[15:04:42] [INFO] WS status: connected=true authed=true last_recv=42s last_send=30s
+[15:04:46] [INFO] Device optimizations applied
+[15:05:43] [DBG] Session: token expiring, refreshing...
+[15:05:43] [INFO] Session: authenticated
+[15:05:44] [DBG] Session: active (5.0/15.0 slots)
+[15:07:44] [DBG] Session: active (5.0/15.0 slots)
+[15:09:42] [INFO] WS status: connected=true authed=true last_recv=27s last_send=30s
+[15:09:46] [INFO] Device optimizations applied
+[15:09:46] [DBG] Session: active (5.0/15.0 slots)
+[15:11:44] [DBG] Session: active (5.0/15.0 slots)
+[15:13:44] [DBG] Session: active (5.0/15.0 slots)
+[15:14:42] [INFO] WS status: connected=true authed=true last_recv=12s last_send=30s
+[15:14:45] [INFO] Device optimizations applied
+[15:15:44] [DBG] Session: active (5.0/15.0 slots)
+[15:17:44] [DBG] Session: active (5.0/15.0 slots)
+[15:19:42] [INFO] WS status: connected=true authed=true last_recv=42s last_send=30s
+[15:19:46] [INFO] Device optimizations applied
+[15:19:46] [DBG] Session: active (5.0/15.0 slots)
+[15:21:44] [DBG] Session: active (5.0/15.0 slots)
+[15:23:43] [DBG] Session: active (5.0/15.0 slots)
+[15:24:42] [INFO] WS status: connected=true authed=true last_recv=27s last_send=30s
+[15:24:46] [INFO] Device optimizations applied
+[15:25:43] [DBG] Session: active (5.0/15.0 slots)
+[15:27:43] [DBG] Session: active (5.0/15.0 slots)
+[15:29:42] [INFO] WS status: connected=true authed=true last_recv=12s last_send=30s
+[15:29:46] [INFO] Device optimizations applied
+[15:29:46] [DBG] Session: active (5.0/15.0 slots)
+[15:31:44] [DBG] Session: active (5.0/15.0 slots)
+[15:33:43] [DBG] Session: active (5.0/15.0 slots)
+[15:34:42] [INFO] WS status: connected=true authed=true last_recv=42s last_send=30s
+[15:34:46] [INFO] Device optimizations applied
+[15:35:43] [DBG] Session: token expiring, refreshing...
+[15:35:43] [INFO] Session: authenticated
+[15:35:44] [DBG] Session: active (5.0/15.0 slots)
+[15:37:44] [DBG] Session: active (5.0/15.0 slots)
+[15:39:42] [INFO] WS status: connected=true authed=true last_recv=27s last_send=30s
+[15:39:46] [INFO] Device optimizations applied
+[15:39:46] [DBG] Session: active (5.0/15.0 slots)
+[15:41:43] [DBG] Session: active (5.0/15.0 slots)
+[15:43:43] [DBG] Session: active (5.0/15.0 slots)
+[15:44:42] [INFO] WS status: connected=true authed=true last_recv=12s last_send=30s
+[15:44:46] [INFO] Device optimizations applied
+[15:45:44] [DBG] Session: active (5.0/15.0 slots)
+[15:47:44] [DBG] Session: active (5.0/15.0 slots)
+[15:49:42] [INFO] WS status: connected=true authed=true last_recv=42s last_send=30s
+[15:49:46] [INFO] Device optimizations applied
+[15:49:46] [DBG] Session: active (5.0/15.0 slots)
+[15:51:43] [DBG] Session: active (5.0/15.0 slots)
+[15:53:44] [DBG] Session: active (5.0/15.0 slots)
+[15:54:42] [INFO] WS status: connected=true authed=true last_recv=27s last_send=30s
+[15:54:46] [INFO] Device optimizations applied
+[15:55:44] [DBG] Session: active (5.0/15.0 slots)
+[15:57:43] [DBG] Session: active (5.0/15.0 slots)
+[15:59:42] [INFO] WS status: connected=true authed=true last_recv=12s last_send=30s
+[15:59:46] [INFO] Device optimizations applied
+[15:59:46] [DBG] Session: active (5.0/15.0 slots)
+[16:01:44] [DBG] Session: active (5.0/15.0 slots)
+[16:03:43] [DBG] Session: active (5.0/15.0 slots)
+[16:04:42] [INFO] WS status: connected=true authed=true last_recv=41s last_send=30s
+[16:04:45] [INFO] Device optimizations applied
+[16:05:43] [DBG] Session: token expiring, refreshing...
+[16:05:44] [INFO] Session: authenticated
+[16:05:44] [DBG] Session: active (5.0/15.0 slots)
+[16:07:43] [DBG] Session: active (5.0/15.0 slots)
+[16:09:42] [INFO] WS status: connected=true authed=true last_recv=26s last_send=30s
+[16:09:46] [INFO] Device optimizations applied
+[16:09:46] [DBG] Session: active (5.0/15.0 slots)
+[16:11:44] [DBG] Session: active (5.0/15.0 slots)
+[16:13:43] [DBG] Session: active (5.0/15.0 slots)
+[16:14:42] [INFO] WS status: connected=true authed=true last_recv=11s last_send=30s
+[16:14:46] [INFO] Device optimizations applied
+[16:15:44] [DBG] Session: active (5.0/15.0 slots)
+[16:17:43] [DBG] Session: active (5.0/15.0 slots)
+[16:19:42] [INFO] WS status: connected=true authed=true last_recv=40s last_send=30s
+[16:19:46] [INFO] Device optimizations applied
+[16:19:46] [DBG] Session: active (5.0/15.0 slots)
+[16:21:43] [DBG] Session: active (5.0/15.0 slots)
+[16:23:43] [DBG] Session: active (5.0/15.0 slots)
+[16:24:42] [INFO] WS status: connected=true authed=true last_recv=25s last_send=30s
+[16:24:45] [INFO] Device optimizations applied
+[16:25:43] [DBG] Session: active (5.0/15.0 slots)
+[16:27:43] [DBG] Session: active (5.0/15.0 slots)
+[16:29:42] [INFO] WS status: connected=true authed=true last_recv=10s last_send=30s
+[16:29:46] [INFO] Device optimizations applied
+[16:29:46] [DBG] Session: active (5.0/15.0 slots)
+[16:31:44] [DBG] Session: active (5.0/15.0 slots)
+[16:33:44] [DBG] Session: active (5.0/15.0 slots)
+[16:34:42] [INFO] WS status: connected=true authed=true last_recv=40s last_send=30s
+[16:34:46] [INFO] Device optimizations applied
+[16:35:43] [DBG] Session: token expiring, refreshing...
+[16:35:43] [INFO] Session: authenticated
+[16:35:44] [DBG] Session: active (5.0/15.0 slots)
+[16:37:44] [DBG] Session: active (5.0/15.0 slots)
+[16:39:42] [INFO] WS status: connected=true authed=true last_recv=25s last_send=30s
+[16:39:46] [INFO] Device optimizations applied
+[16:39:46] [DBG] Session: active (5.0/15.0 slots)
+[16:41:44] [DBG] Session: active (5.0/15.0 slots)
+[16:43:43] [DBG] Session: active (5.0/15.0 slots)
+[16:44:42] [INFO] WS status: connected=true authed=true last_recv=10s last_send=30s
+[16:44:46] [INFO] Device optimizations applied
+[16:45:43] [DBG] Session: active (5.0/15.0 slots)
+[16:47:43] [DBG] Session: active (5.0/15.0 slots)
+[16:49:42] [INFO] WS status: connected=true authed=true last_recv=40s last_send=30s
+[16:49:46] [INFO] Device optimizations applied
+[16:49:46] [DBG] Session: active (5.0/15.0 slots)
+[16:51:43] [DBG] Session: active (5.0/15.0 slots)
+[16:53:44] [DBG] Session: active (5.0/15.0 slots)
+[16:54:42] [INFO] WS status: connected=true authed=true last_recv=25s last_send=30s
+[16:54:45] [INFO] Device optimizations applied
+[16:55:43] [DBG] Session: active (5.0/15.0 slots)
+[16:57:43] [DBG] Session: active (5.0/15.0 slots)
+[16:59:42] [INFO] WS status: connected=true authed=true last_recv=10s last_send=30s
+[16:59:46] [INFO] Device optimizations applied
+[16:59:46] [DBG] Session: active (5.0/15.0 slots)
+[17:01:44] [DBG] Session: active (5.0/15.0 slots)
+[17:03:44] [DBG] Session: active (5.0/15.0 slots)
+[17:04:42] [INFO] WS status: connected=true authed=true last_recv=40s last_send=30s
+[17:04:46] [INFO] Device optimizations applied
+[17:05:43] [DBG] Session: token expiring, refreshing...
+[17:05:43] [INFO] Session: authenticated
+[17:05:44] [DBG] Session: active (5.0/15.0 slots)
+[17:07:44] [DBG] Session: active (5.0/15.0 slots)
+[17:09:42] [INFO] WS status: connected=true authed=true last_recv=25s last_send=30s
+[17:09:46] [INFO] Device optimizations applied
+[17:09:46] [DBG] Session: active (5.0/15.0 slots)
+[17:11:43] [DBG] Session: active (5.0/15.0 slots)
+[17:13:43] [DBG] Session: active (5.0/15.0 slots)
+[17:14:42] [INFO] WS status: connected=true authed=true last_recv=9s last_send=30s
+[17:14:46] [INFO] Device optimizations applied
+[17:15:44] [DBG] Session: active (5.0/15.0 slots)
+[17:17:44] [DBG] Session: active (5.0/15.0 slots)
+[17:19:42] [INFO] WS status: connected=true authed=true last_recv=39s last_send=30s
+[17:19:46] [INFO] Device optimizations applied
+[17:19:46] [DBG] Session: active (5.0/15.0 slots)
+[17:21:44] [DBG] Session: active (5.0/15.0 slots)
+[17:23:44] [DBG] Session: active (5.0/15.0 slots)
+[17:24:42] [INFO] WS status: connected=true authed=true last_recv=3s last_send=30s
+[17:24:45] [INFO] Device optimizations applied
+[17:25:43] [DBG] Session: active (5.0/15.0 slots)
+[17:27:44] [DBG] Session: active (5.0/15.0 slots)
+[17:29:42] [INFO] WS status: connected=true authed=true last_recv=9s last_send=30s
+[17:29:46] [INFO] Device optimizations applied
+[17:29:46] [DBG] Session: active (5.0/15.0 slots)
+[17:31:44] [DBG] Session: active (5.0/15.0 slots)
+[17:33:43] [DBG] Session: active (5.0/15.0 slots)
+[17:34:42] [INFO] WS status: connected=true authed=true last_recv=39s last_send=30s
+[17:34:45] [INFO] Device optimizations applied
+[17:35:43] [DBG] Session: token expiring, refreshing...
+[17:35:43] [INFO] Session: authenticated
+[17:35:44] [DBG] Session: active (5.0/15.0 slots)
+[17:37:44] [DBG] Session: active (5.0/15.0 slots)
+[17:39:42] [INFO] WS status: connected=true authed=true last_recv=23s last_send=30s
+[17:39:46] [INFO] Device optimizations applied
+[17:39:46] [DBG] Session: active (5.0/15.0 slots)
+[17:41:44] [DBG] Session: active (5.0/15.0 slots)
+[17:43:44] [DBG] Session: active (5.0/15.0 slots)
+[17:44:42] [INFO] WS status: connected=true authed=true last_recv=9s last_send=30s
+[17:44:46] [INFO] Device optimizations applied
+[17:45:44] [DBG] Session: active (5.0/15.0 slots)
+[17:47:44] [DBG] Session: active (5.0/15.0 slots)
+[17:49:42] [INFO] WS status: connected=true authed=true last_recv=38s last_send=30s
+[17:49:46] [INFO] Device optimizations applied
+[17:49:46] [DBG] Session: active (5.0/15.0 slots)
+[17:51:44] [DBG] Session: active (5.0/15.0 slots)
+[17:53:43] [DBG] Session: active (5.0/15.0 slots)
+[17:54:42] [INFO] WS status: connected=true authed=true last_recv=23s last_send=30s
+[17:54:46] [INFO] Device optimizations applied
+[17:55:44] [DBG] Session: active (5.0/15.0 slots)
+[17:57:44] [DBG] Session: active (5.0/15.0 slots)
